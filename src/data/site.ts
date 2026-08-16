@@ -48,6 +48,14 @@ export const categories: Category[] = [
     seoDescription: 'Compare AI coding tools for autocomplete, debugging, and app creation.',
   },
   {
+    slug: 'testing',
+    name: 'Testing and QA',
+    description: 'AI tools for validating end-user workflows across web and mobile applications.',
+    audience: 'Software teams, QA engineers, and developers shipping user-facing applications.',
+    seoTitle: 'AI Tools for Software Testing and QA',
+    seoDescription: 'Explore AI tools for application testing, QA automation, and workflow validation.',
+  },
+  {
     slug: 'image-generation',
     name: 'Image generation',
     description: 'Text-to-image tools for concept art, marketing visuals, thumbnails, and brand assets.',
@@ -273,6 +281,30 @@ export const tools: Tool[] = [
     ],
     cons: [
       'Less familiar to users who only want autocomplete',
+    ],
+  },
+  {
+    slug: 'agent-qa',
+    name: 'Agent QA',
+    tagline: 'Natural-language application QA through CLI and MCP workflows.',
+    description: 'Agent QA is an application-QA harness for natural-language web and mobile tests. Its current FSL-1.1-ALv2 release is source-available rather than OSI-approved open source, and each release converts to Apache-2.0 two years after publication.',
+    bestFor: 'Software teams using agentic tooling to validate end-user application workflows.',
+    pricing: 'No Agent QA package fee; separately configured model, browser, or device providers may charge.',
+    website: 'https://github.com/vostride/agent-qa',
+    categories: ['testing', 'coding', 'agents', 'automation'],
+    features: [
+      'Natural-language test definitions for web and mobile applications',
+      'CLI execution and an MCP stdio interface',
+      'Project initialization and test-definition validation commands',
+    ],
+    pros: [
+      'CLI and MCP access ship in the same package',
+      'Web and mobile targets use the same natural-language workflow',
+      'Focuses on end-user application behavior',
+    ],
+    cons: [
+      'Requires separately configured model and browser or device providers',
+      'Current releases are FSL source-available rather than OSI-approved open source',
     ],
   },
   {
